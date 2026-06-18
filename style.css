@@ -1,0 +1,139 @@
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    font-family:'Roboto', sans-serif;
+}
+/** header styling**/
+header, .hero {
+    background-color: #1F2937;
+}
+header{
+    color:#e5e7eb;
+    font-size: 18px;
+    display:flex;
+    justify-content: space-between;
+    padding:14px;
+    align-items: center;
+}
+.headerlinks ul{
+    display: flex;
+    gap:10px;
+}
+.headerlinks ul li{
+    list-style: none;
+}
+/** HERO STYLING**/
+
+.hero{
+    display:flex;
+    justify-content: center;
+    gap:45px;
+    padding:25px;
+}
+.hero img{
+    height:200px;
+    width:400px;
+}
+.webisawsum h1{
+    font-weight: 900;
+    font-size: 48px;
+    color:#f9faf8;
+}
+.webisawsum p{
+    font-size: 18px;
+    color:#e5e7eb;
+    margin:15px 0px;
+}
+#button1 button{
+    background-color: #3882f6;
+    font-size: 20px;
+    font-weight: 600;
+    color:#f9faf8;
+    padding:10px 15px;
+    border-radius: 12px;
+}
+#button1{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    padding:10px;
+    margin:10px;
+    font-weight: 900;
+    font-size: 36px;
+    color:#1f2937;
+
+
+}
+/** information wiith cards **/
+#info{
+    display:flex;
+    gap:17px;
+    justify-content: space-evenly;
+    margin:15px;
+
+}
+
+.card img{
+    height: 400px;
+    width: 200px;
+    border:2px solid #3882f6;
+    align-self: center;
+}
+.card{
+    width: 22%;
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+}
+.card p{
+    text-align: center;
+}
+
+/** QUOTE SECTION **/
+#quotesection{
+    background-color: #e5e7eb;
+    padding:20px;
+    display: flex;
+    justify-content: center;
+    
+}
+#quotesection h3{
+    margin:10px;
+    align-self: flex-end;
+}
+blockquote{
+    font-size: 36px;
+    font-weight: 300;
+    color:#1f2937;
+}
+#inner{
+    display: flex;
+    flex-direction: column;
+    width:500px;
+}
+
+/**FOOTER**/
+
+footer{
+    background-color: #3882f6;
+    margin: 35px 150px;
+    display:flex;
+    justify-content: space-around;
+    padding:20px;
+    align-items: center;
+    border-radius: 14px;
+    color:#f9faf8;
+}
+button{
+    padding:7px 12px;
+    border-radius: 12px;
+    border: 2px solid #f9faf8;
+    color: #f9faf8;
+    font-size: 18px ;
+    background-color: #3882f6;
+}
